@@ -5,7 +5,7 @@ Features include:
 * Formatting classes for bold, italic and underlined text
 * Buttons in various colors
 * Hyperlink styling
-* Color classes on any element (<p class="text-success">, for example)
+* Color classes on any element
 * Code blocks
 * Text block width classes
 * Quotes
